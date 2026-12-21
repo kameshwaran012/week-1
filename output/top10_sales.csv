@@ -1,0 +1,11 @@
+Order ID,Order Date,Customer Name,Region,Category,Sub-Category,Product Name,Sales,Quantity,Profit
+CA-2012-SM20320140-40985,2012-03-17,Sean Miller,Southern US,Technology,Machines,Cisco TelePresence System EX90 Videoconferencing Unit,22638.48,6,-1811.0784000000021
+CA-2014-TC20980140-41915,2014-10-03,Tamara Chand,Central US,Technology,Copiers,Canon imageCLASS 2200 Advanced Copier,17499.949999999997,5,8399.975999999999
+CA-2015-RB19360140-42087,2015-03-24,Raymond Buch,Western US,Technology,Copiers,Canon imageCLASS 2200 Advanced Copier,13999.96,4,6719.980799999999
+CA-2015-TA21385140-42300,2015-10-23,Tom Ashbrook,Eastern US,Technology,Copiers,Canon imageCLASS 2200 Advanced Copier,11199.968,4,3919.988799999999
+CA-2015-HL15040140-42326,2015-11-18,Hunter Lopez,Eastern US,Technology,Copiers,Canon imageCLASS 2200 Advanced Copier,10499.97,3,5039.9856
+CA-2014-AB10105140-41991,2014-12-18,Adrian Barton,Central US,Office Supplies,Binders,GBC Ibimaster 500 Manual ProClick Binding System,9892.74,13,4946.37
+CA-2012-SC20095140-41174,2012-09-22,Sanjit Chand,Central US,Office Supplies,Binders,Ibico EPK-21 Electric Binding System,9449.95,5,4630.4755000000005
+US-2014-BS11365140-41746,2014-04-17,Bill Shonely,Eastern US,Technology,Machines,"3D Systems Cube Printer, 2nd Generation, Magenta",9099.93,7,2365.9817999999996
+CA-2014-SE20110140-41672,2014-02-02,Sanjit Engle,Southern US,Technology,Machines,"HP Designjet T520 Inkjet Large Format Printer - 24"" Color",8749.95,5,2799.9839999999995
+CA-2014-CC12370140-41783,2014-05-24,Christopher Conant,Eastern US,Technology,Copiers,Canon imageCLASS 2200 Advanced Copier,8399.975999999999,4,1119.996799999999
