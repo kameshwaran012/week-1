@@ -8,7 +8,7 @@ An Excel dashboard analysing sales performance of the Global Superstore
 dataset: total revenue, sales by category, yearly sales trends and
 department-wise (segment) revenue — built after cleaning the data.
 
-![Category revenue](charts/category_revenue.png)
+![Category revenue](charts/charts/category_revenue.png)
 
 ## Objective
 
@@ -58,9 +58,9 @@ Suggested tutorial video: https://youtu.be/NMuV2o9yrE4
   Central Asia made a loss despite sales
 - Mean sale $246.49 vs median $85.05 — a few large orders pull the average up
 
-![Yearly trend](charts/yearly_trend.png)
-![Segment revenue](charts/segment_revenue.png)
-![Top regions](charts/region_revenue.png)
+![Yearly trend](charts/charts/yearly_trend.png)
+![Segment revenue](charts/charts/segment_revenue.png)
+![Top regions](charts/charts/region_revenue.png)
 
 ## Practice Questions Completed
 
